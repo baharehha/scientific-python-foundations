@@ -66,4 +66,4 @@ are under development.
 
 ## Project Status
 
-Under active development.
+Statistical functions are being developed and validated against NumPy.
