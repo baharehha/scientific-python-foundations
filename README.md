@@ -54,6 +54,15 @@ scientific-python-foundations/
 ├── uv.lock
 └── README.md
 ```
+## Statistical Functions
+
+The package currently provides:
+
+- Arithmetic mean calculation.
+- Input validation for empty datasets.
+
+Additional statistical process monitoring functions
+are under development.
 
 ## Project Status
 
