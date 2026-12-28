@@ -70,3 +70,10 @@ are under development.
 
 The project is currently in the scientific Python foundations phase.
 Statistical functions are being developed and validated against NumPy.
+
+## Reproducibility
+
+The computational environment is managed using uv.
+Dependencies are version-controlled through `pyproject.toml`
+and `uv.lock` to support consistent environment reconstruction.
+
