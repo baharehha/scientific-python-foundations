@@ -54,12 +54,14 @@ scientific-python-foundations/
 ├── uv.lock
 └── README.md
 ```
+
 ## Statistical Functions
 
 The package currently provides:
 
 - Arithmetic mean calculation.
-- Input validation for empty datasets.
+- Sample variance calculation using Bessel's correction.
+- Input validation for empty or insufficient datasets.
 
 Additional statistical process monitoring functions
 are under development.
@@ -67,3 +69,4 @@ are under development.
 ## Project Status
 
 The project is currently in the scientific Python foundations phase.
+Statistical functions are being developed and validated against NumPy.
