@@ -1,0 +1,60 @@
+# Scientific Python Foundations
+
+A practical learning project focused on scientific Python,
+reproducible computational workflows, and industrial data science.
+
+## Objectives
+
+- Develop proficiency in scientific Python.
+- Build reproducible computational environments.
+- Implement statistical process monitoring methods.
+- Apply software engineering and testing practices.
+
+## Technology Stack
+
+- Python 3.12
+- uv
+- NumPy
+- SciPy
+- Pandas
+- Matplotlib
+- Jupyter
+- pytest
+- Ruff
+
+## Environment Setup
+
+Install uv, then run:
+
+```bash
+uv sync --locked
+```
+
+## Usage
+
+Validate the package installation:
+
+```bash
+uv run scientific-python-foundations
+```
+
+Launch JupyterLab:
+
+```bash
+uv run jupyter lab
+```
+
+## Project Structure
+
+```text
+scientific-python-foundations/
+├── notebooks/
+├── src/
+├── pyproject.toml
+├── uv.lock
+└── README.md
+```
+
+## Project Status
+
+Under active development.
