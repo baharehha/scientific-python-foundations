@@ -1,7 +1,7 @@
 [project]
 name = "scientific-python-foundations"
 version = "0.1.0"
-description = "Add your description here"
+description = "Scientific Python foundations for reproducible industrial data science and statistical process monitoring."
 readme = "README.md"
 authors = [
     { name = "baharehha", email = "47155706+baharehha@users.noreply.github.com" }
