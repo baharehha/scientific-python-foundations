@@ -40,3 +40,6 @@ Thumbs.db
 
 # Jupyter runtime files
 .jupyter/
+
+# Local learning exercises
+/practice/
