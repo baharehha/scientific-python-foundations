@@ -66,4 +66,4 @@ are under development.
 
 ## Project Status
 
-Under active development.
+The project is currently in the scientific Python foundations phase.
